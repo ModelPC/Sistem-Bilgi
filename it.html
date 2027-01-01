@@ -15,13 +15,13 @@
 <link rel="alternate" hreflang="da" href="https://modelpc.github.io/Sistem-Bilgi/da.html">
 <link rel="alternate" hreflang="tr" href="https://modelpc.github.io/Sistem-Bilgi/">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=110a4b25">
+<link rel="stylesheet" href="style.css?v=b5eed2c4">
 </head>
 <body id="top">
 <nav class="bar" aria-label="Pagina">
   <div class="wrap">
-    <div class="links"><a href="#uygulama">L’app</a><a href="#kurulum">Installazione</a><a href="#sorunlar">Problemi</a></div>
-    <details class="drop menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></summary><div><a href="#uygulama">L’app</a><a href="#kurulum">Installazione</a><a href="#sorunlar">Problemi</a></div></details>
+    <div class="links"><a href="#uygulama">L’app</a><a href="#kurulum">Installazione</a><a href="#sorunlar">Problemi</a><a href="contatti.html">Contatti</a></div>
+    <details class="drop menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></summary><div><a href="#uygulama">L’app</a><a href="#kurulum">Installazione</a><a href="#sorunlar">Problemi</a><a href="contatti.html">Contatti</a></div></details>
     <a class="logo" href="#top"><svg viewBox="0 0 54 48" fill="none" stroke="#E9A074" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg>Sistem Bilgi</a>
     <div class="tools">
       <details class="drop langs"><summary aria-label="Lingua: Italiano"><span class="full">Italiano</span><span class="code">IT</span></summary><div><a class="lang" href="en.html" lang="en" hreflang="en">English</a><a class="lang" href="de.html" lang="de" hreflang="de">Deutsch</a><a class="lang" href="fr.html" lang="fr" hreflang="fr">Français</a><a class="lang" href="es.html" lang="es" hreflang="es">Español</a><a class="lang" href="da.html" lang="da" hreflang="da">Dansk</a><a class="lang" href="./" lang="tr" hreflang="tr">Türkçe</a></div></details>
@@ -190,14 +190,14 @@
           Scarica per Mac</a><p>Versione <span class="ver">2.0</span>, <span class="size">1,1</span> MB<br>macOS 13 o successivo, Apple Silicon e Intel</p></div>
     <div><h2>Pagina</h2><ul><li><a href="#uygulama">L’app</a></li><li><a href="#kurulum">Installazione</a></li><li><a href="#sorunlar">Problemi</a></li><li><a href="#versioni-precedenti">Versioni precedenti</a></li></ul></div>
     <div class="lang-col"><h2>Lingua</h2><ul class="tongues"><li><a href="it.html" lang="it" aria-current="page">Italiano</a></li><li><a href="en.html" lang="en" hreflang="en">English</a></li><li><a href="de.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="fr.html" lang="fr" hreflang="fr">Français</a></li><li><a href="es.html" lang="es" hreflang="es">Español</a></li><li><a href="da.html" lang="da" hreflang="da">Dansk</a></li><li><a href="./" lang="tr" hreflang="tr">Türkçe</a></li></ul></div>
-    <div><h2>ModelPC</h2><ul><li><a href="mailto:modelpc91@gmail.com">Invia un’email</a></li><li><a href="https://www.youtube.com/@model-pc">YouTube</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi">GitHub</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi/blob/main/LICENSE">Licenza MIT</a></li></ul></div>
+    <div><h2>ModelPC</h2><ul><li><a href="contatti.html">Contatti</a></li><li><a href="https://www.youtube.com/@model-pc">YouTube</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi">GitHub</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi/blob/main/LICENSE">Licenza MIT</a></li></ul></div>
   </div>
 </div></footer>
 <script>
 const drops = [...document.querySelectorAll('.drop')];
 document.addEventListener('click', e => { for (const d of drops) if (!d.contains(e.target) || e.target.closest('.drop a')) d.open = false; });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') for (const d of drops) if (d.open) { d.open = false; d.firstElementChild.focus(); } });
-const links = [...document.querySelectorAll('.links a')];
+const links = [...document.querySelectorAll('.links a[href^="#"]')];
 const mark = () => {
   const now = links.filter(a => document.querySelector(a.hash).getBoundingClientRect().top < innerHeight * .4).pop();
   for (const a of links) a === now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
