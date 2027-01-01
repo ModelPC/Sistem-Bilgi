@@ -33,3 +33,7 @@ Uygulama yalnızca genel IP adresinizi göstermek için api.ipify.org adresine b
 ## Önceki sürümler
 
 [Sistem Bilgi 1.1](https://github.com/ModelPC/Sistem-Bilgi/releases/tag/v1.1) (8 Mart 2026)
+
+## Lisans
+
+[MIT](LICENSE)
