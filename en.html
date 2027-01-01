@@ -7,17 +7,20 @@
 <meta name="description" content="Download Sistem Bilgi for your Mac and install it in three steps. macOS 13 or later, Apple silicon and Intel.">
 <meta property="og:title" content="Sistem Bilgi: see your Mac as a live logic board">
 <meta property="og:image" content="https://modelpc.github.io/Sistem-Bilgi/overview-dark-en.jpg">
-<link rel="alternate" hreflang="tr" href="https://modelpc.github.io/Sistem-Bilgi/">
 <link rel="alternate" hreflang="en" href="https://modelpc.github.io/Sistem-Bilgi/en.html">
-<link rel="alternate" hreflang="da" href="https://modelpc.github.io/Sistem-Bilgi/da.html">
 <link rel="alternate" hreflang="de" href="https://modelpc.github.io/Sistem-Bilgi/de.html">
+<link rel="alternate" hreflang="fr" href="https://modelpc.github.io/Sistem-Bilgi/fr.html">
+<link rel="alternate" hreflang="es" href="https://modelpc.github.io/Sistem-Bilgi/es.html">
+<link rel="alternate" hreflang="it" href="https://modelpc.github.io/Sistem-Bilgi/it.html">
+<link rel="alternate" hreflang="da" href="https://modelpc.github.io/Sistem-Bilgi/da.html">
+<link rel="alternate" hreflang="tr" href="https://modelpc.github.io/Sistem-Bilgi/">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=ed2d92f1">
+<link rel="stylesheet" href="style.css?v=ba566f25">
 </head>
 <body>
 <header class="hero">
   <div class="wrap">
-    <div class="brand"><span><svg viewBox="0 0 54 48" fill="none" stroke="#0C1719" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg></span>Sistem Bilgi<nav aria-label="Page"><a href="#uygulama">The app</a><a href="#kurulum">Install</a><a href="#sorunlar">Troubleshooting</a><span class="langs"><a class="lang" href="./" lang="tr" hreflang="tr">Türkçe</a><a class="lang" href="da.html" lang="da" hreflang="da">Dansk</a><a class="lang" href="de.html" lang="de" hreflang="de">Deutsch</a></span></nav></div>
+    <div class="brand"><span><svg viewBox="0 0 54 48" fill="none" stroke="#0C1719" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg></span>Sistem Bilgi<nav aria-label="Page"><a href="#uygulama">The app</a><a href="#kurulum">Install</a><a href="#sorunlar">Troubleshooting</a><details class="langs"><summary aria-label="Language: English">English</summary><div><a class="lang" href="de.html" lang="de" hreflang="de">Deutsch</a><a class="lang" href="fr.html" lang="fr" hreflang="fr">Français</a><a class="lang" href="es.html" lang="es" hreflang="es">Español</a><a class="lang" href="it.html" lang="it" hreflang="it">Italiano</a><a class="lang" href="da.html" lang="da" hreflang="da">Dansk</a><a class="lang" href="./" lang="tr" hreflang="tr">Türkçe</a></div></details></nav></div>
     <div class="pitch">
       <h1>See your Mac as a live logic board</h1>
       <p>Processor, memory, storage, network and battery on one screen. Download it and install in three steps.</p>
@@ -171,6 +174,9 @@
 
 <footer><div class="wrap"><span>ModelPC</span><a href="mailto:modelpc91@gmail.com">Send an email</a><a href="https://www.youtube.com/@model-pc">YouTube</a><a href="https://github.com/ModelPC/Sistem-Bilgi">GitHub</a><a href="https://github.com/ModelPC/Sistem-Bilgi/blob/main/LICENSE">MIT license</a></div></footer>
 <script>
+const langs = document.querySelector('.langs');
+document.addEventListener('click', e => { if (!langs.contains(e.target)) langs.open = false; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && langs.open) { langs.open = false; langs.firstElementChild.focus(); } });
 for (const b of document.querySelectorAll('[data-copy]')) b.addEventListener('click', async () => {
   const text = b.dataset.copy === 'url' ? location.href.split('#')[0] : document.querySelector('.hash').textContent;
   const label = b.textContent;

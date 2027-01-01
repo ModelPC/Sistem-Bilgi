@@ -104,7 +104,14 @@ footer a,footer span{display:inline-block;padding:6px 0}
 .brand nav a{padding:10px 0;color:var(--b-soft);text-decoration:none}
 .brand nav a:hover{color:var(--b-ink);text-decoration:underline;text-underline-offset:5px}
 .brand nav .lang{color:var(--b-ink)}
-.brand nav .langs{all:unset;display:flex;gap:inherit}
+.brand nav .langs{position:relative;margin:0;padding:0;border:0;max-width:none}
+.langs summary{display:flex;align-items:center;gap:8px;padding:10px 0;color:var(--b-ink);font-weight:500;list-style:none}
+.langs summary::-webkit-details-marker{display:none}
+.langs summary::after{content:"";width:7px;height:7px;margin-top:-4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.langs[open] summary::after{margin-top:4px;transform:rotate(225deg)}
+.langs div{position:absolute;right:0;top:100%;z-index:5;min-width:160px;padding:8px;border-radius:12px;background:var(--pack);box-shadow:0 14px 40px #0008}
+.brand nav .langs div a{display:block;padding:9px 14px;border-radius:8px}
+.brand nav .langs div a:hover{background:var(--board);text-decoration:none}
 .phone{display:none}
 .copy{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
 .copy:hover{border-color:var(--copper)}
@@ -147,6 +154,6 @@ footer a,footer span{display:inline-block;padding:6px 0}
   .after .panel{max-width:280px}
   .drag figure{width:84px}.tile{width:68px;height:68px;border-radius:16px}.app svg,.folder svg{width:42px}
 }
-@media (max-width:560px){.tabs{gap:8px}.tabs label{padding:0 13px;font-size:.95rem}.brand nav{margin-left:0;width:100%}}
+@media (max-width:560px){.tabs{gap:8px}.tabs label{padding:0 13px;font-size:.95rem}.brand nav{margin-left:0;width:100%}.brand{position:relative}.brand nav .langs{position:absolute;right:0;top:-2px}}
 @media (hover:none) and (pointer:coarse){.phone{display:block;margin-top:22px;color:var(--b-ink)}.phone .copy{display:block;margin-top:10px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.move{animation:none}}
