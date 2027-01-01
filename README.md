@@ -30,7 +30,7 @@ macOS 13 veya üzeri. Apple Silicon ve Intel.
 
 ## Gizlilik
 
-Uygulama yalnızca genel IP adresinizi göstermek için api.ipify.org adresine bağlanır; bu da Ağ veya Rapor sayfasını açtığınızda olur.
+Uygulama yalnızca genel IP adresinizi göstermek için api.ipify.org adresine bağlanır; bu da Ağ veya Rapor sayfasını açtığınızda olur. Ayrıntılar: [Gizlilik politikası](https://modelpc.github.io/Sistem-Bilgi/gizlilik.html).
 
 ## Önceki sürümler
 
