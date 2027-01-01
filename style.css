@@ -44,6 +44,17 @@ img{display:block;max-width:100%;height:auto}
 .drop>div a[hidden]{display:none}
 .drop>div a:hover{background:var(--board)}
 .code,.menu{display:none}
+/* Bayraklar: emoji bayraklar Windows'ta görünmediği için SVG */
+.drop>div .lang{display:flex;align-items:center;gap:12px}
+.drop>div .lang[hidden]{display:none}
+.lang::before,.langs summary::before{content:"";flex:none;width:24px;height:16px;border-radius:3px;background:center/cover;box-shadow:0 0 0 1px #ffffff2e}
+.lang[lang=tr]::before,[lang=tr] .langs summary::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Cpath fill='%23E30A17' d='M0 0h30v20h-30z'/%3E%3Ccircle cx='10' cy='10' r='5' fill='%23fff'/%3E%3Ccircle cx='11.25' cy='10' r='4' fill='%23E30A17'/%3E%3Cpolygon fill='%23fff' points='13.90,10.00 15.63,9.44 15.63,7.62 16.70,9.09 18.42,8.53 17.35,10.00 18.42,11.47 16.70,10.91 15.63,12.38 15.63,10.56'/%3E%3C/svg%3E")}
+.lang[lang=en]::before,[lang=en] .langs summary::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Cpath fill='%23012169' d='M0 0h30v20h-30z'/%3E%3Cpath stroke='%23fff' stroke-width='4' d='M0 0l30 20M30 0L0 20'/%3E%3Cpath stroke='%23C8102E' stroke-width='1.6' d='M0 0l30 20M30 0L0 20'/%3E%3Cpath stroke='%23fff' stroke-width='6.6' d='M15 0v20M0 10h30'/%3E%3Cpath stroke='%23C8102E' stroke-width='4' d='M15 0v20M0 10h30'/%3E%3C/svg%3E")}
+.lang[lang=de]::before,[lang=de] .langs summary::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Cpath fill='%23000' d='M0 0h30v7h-30z'/%3E%3Cpath fill='%23D00' d='M0 6.67h30v7h-30z'/%3E%3Cpath fill='%23FFCE00' d='M0 13.33h30v6.67h-30z'/%3E%3C/svg%3E")}
+.lang[lang=fr]::before,[lang=fr] .langs summary::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Cpath fill='%23000091' d='M0 0h10v20h-10z'/%3E%3Cpath fill='%23fff' d='M10 0h10v20h-10z'/%3E%3Cpath fill='%23E1000F' d='M20 0h10v20h-10z'/%3E%3C/svg%3E")}
+.lang[lang=es]::before,[lang=es] .langs summary::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Cpath fill='%23AA151B' d='M0 0h30v20h-30z'/%3E%3Cpath fill='%23F1BF00' d='M0 5h30v10h-30z'/%3E%3C/svg%3E")}
+.lang[lang=it]::before,[lang=it] .langs summary::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Cpath fill='%23008C45' d='M0 0h10v20h-10z'/%3E%3Cpath fill='%23F4F5F0' d='M10 0h10v20h-10z'/%3E%3Cpath fill='%23CD212A' d='M20 0h10v20h-10z'/%3E%3C/svg%3E")}
+.lang[lang=da]::before,[lang=da] .langs summary::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Cpath fill='%23C8102E' d='M0 0h30v20h-30z'/%3E%3Cpath stroke='%23fff' stroke-width='3' d='M10.5 0v20M0 10h30'/%3E%3C/svg%3E")}
 
 .hero{background:linear-gradient(160deg,var(--board),var(--deep));color:var(--b-ink);overflow:hidden}
 
@@ -293,7 +304,7 @@ code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
   .lang-col{order:1}
   .drag figure{width:84px}.tile{width:68px;height:68px;border-radius:16px}.app svg,.folder svg{width:42px}
 }
-@media (max-width:560px){.pair{grid-template-columns:minmax(0,1fr)}.tabs{gap:8px}.tabs label{padding:0 13px;font-size:.95rem}}
+@media (max-width:560px){.code{display:none}.pair{grid-template-columns:minmax(0,1fr)}.tabs{gap:8px}.tabs label{padding:0 13px;font-size:.95rem}}
 @media (hover:none) and (pointer:coarse){.phone{display:block;margin-top:22px;color:var(--b-ink)}.phone .copy{display:block;margin-top:10px}}
 @media (prefers-reduced-motion:reduce){.links a::after{transition:none}html:focus-within{scroll-behavior:auto}.move{animation:none}}
 @media (max-width:365px){.art{padding-left:12px;padding-right:12px}.drag{gap:8px}.drag>svg{width:28px;min-width:0}.drag figure{width:76px}.file{padding:14px;gap:12px}.logo{margin:0 14px;padding:0 10px;font-size:.84rem;gap:7px}.logo svg{width:19px}.logo::before,.logo::after{width:12px}}
