@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release notes: Sistem Bilgi</title>
+<meta name="description" content="What was added, fixed and changed in each version of Sistem Bilgi.">
+<meta property="og:title" content="Release notes: Sistem Bilgi">
+<meta property="og:image" content="https://modelpc.github.io/Sistem-Bilgi/overview-dark-en.jpg">
+<link rel="alternate" hreflang="en" href="https://modelpc.github.io/Sistem-Bilgi/release-notes.html">
+<link rel="alternate" hreflang="de" href="https://modelpc.github.io/Sistem-Bilgi/versionshinweise.html">
+<link rel="alternate" hreflang="fr" href="https://modelpc.github.io/Sistem-Bilgi/notes-de-version.html">
+<link rel="alternate" hreflang="es" href="https://modelpc.github.io/Sistem-Bilgi/notas-de-version.html">
+<link rel="alternate" hreflang="it" href="https://modelpc.github.io/Sistem-Bilgi/note-di-rilascio.html">
+<link rel="alternate" hreflang="da" href="https://modelpc.github.io/Sistem-Bilgi/versionsnoter.html">
+<link rel="alternate" hreflang="tr" href="https://modelpc.github.io/Sistem-Bilgi/surum-notlari.html">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css?v=16a8b707">
+</head>
+<body id="top">
+<nav class="bar" aria-label="Page">
+  <div class="wrap">
+    <div class="links"><a href="en.html#uygulama">The app</a><a href="en.html#kurulum">Install</a><a href="en.html#sorunlar">Troubleshooting</a></div>
+    <details class="drop menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></summary><div><a href="en.html#uygulama">The app</a><a href="en.html#kurulum">Install</a><a href="en.html#sorunlar">Troubleshooting</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></details>
+    <a class="logo" href="en.html"><svg viewBox="0 0 54 48" fill="none" stroke="#E9A074" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg>Sistem Bilgi</a>
+    <div class="tools">
+      <div class="links more"><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+      <details class="drop langs"><summary aria-label="Language: English"><span class="full">English</span><span class="code">EN</span></summary><div><a class="lang" href="versionshinweise.html" lang="de" hreflang="de">Deutsch</a><a class="lang" href="notes-de-version.html" lang="fr" hreflang="fr">Français</a><a class="lang" href="notas-de-version.html" lang="es" hreflang="es">Español</a><a class="lang" href="note-di-rilascio.html" lang="it" hreflang="it">Italiano</a><a class="lang" href="versionsnoter.html" lang="da" hreflang="da">Dansk</a><a class="lang" href="surum-notlari.html" lang="tr" hreflang="tr">Türkçe</a></div></details>
+      <a class="btn" href="Sistem_Bilgi_v2.0.dmg" download>Download</a>
+    </div>
+  </div>
+</nav>
+<main>
+<header class="hero"><div class="wrap"><div class="pitch"><h1>Release notes</h1><p>What was added, fixed and changed in each version.</p></div></div></header>
+<section><div class="wrap policy">
+  <nav class="toc" aria-label="Contents"><h2>Contents</h2>
+    <ul>
+      <li><a href="#v2.0">Version 2.0</a></li>
+      <li><a href="#v1.1">Version 1.1</a></li>
+    </ul>
+  </nav>
+  <article class="notes">
+    <section id="v2.0"><h2>Version 2.0</h2>
+      <p class="when">January 1, 2027</p>
+      <p>The interface was rewritten and measurement errors were fixed.</p>
+      <h3>New</h3>
+      <ul>
+        <li>An <b>Overview</b> page that shows your Mac as a live logic board</li>
+        <li>Detail pages for processor, memory, storage, network and battery</li>
+        <li>Battery status: charge, time remaining and charging</li>
+        <li>Connected disks are listed separately</li>
+        <li>Download and upload speeds are shown separately</li>
+        <li>A new menu bar panel and a live icon</li>
+        <li>Keyboard shortcuts for moving between pages (⌘1–⌘6)</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Core usage showed the average since the Mac started. It now shows the current load.</li>
+        <li>Memory usage could read too high. Cache no longer counts as used.</li>
+        <li>Network speed was wrong when the refresh interval wasn’t 1 second.</li>
+        <li>VPN and internal traffic was added to the network speed a second time.</li>
+        <li>Free storage now includes space that macOS can clear when needed.</li>
+      </ul>
+      <h3>Changed</h3>
+      <ul>
+        <li>The window now opens when the app starts. To prevent this, turn off <b>Show window at launch</b> in Settings.</li>
+        <li>The Report, Settings and Help pages were redesigned. Contact details moved to Help.</li>
+        <li>The options to hide the core, network and disk sections were removed.</li>
+      </ul>
+      <p><a href="https://github.com/ModelPC/Sistem-Bilgi/releases/tag/v2.0">See 2.0 on GitHub</a></p>
+    </section>
+    <section id="v1.1"><h2>Version 1.1</h2>
+      <p class="when">March 8, 2026</p>
+      <p>The version with the old design. It still has the measurement errors listed above, so we don’t recommend it for new installations.</p>
+      <h3>Features</h3>
+      <ul>
+        <li>Processor, memory, storage and network readings</li>
+        <li>Processor percentage in the menu bar</li>
+        <li>A report you can copy and print</li>
+        <li>Seven languages</li>
+      </ul>
+      <p><a href="https://github.com/ModelPC/Sistem-Bilgi/releases/download/v1.1/Sistem_Bilgi_1.1.dmg">Download 1.1</a></p>
+    </section>
+  </article>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <a class="logo" href="en.html"><svg viewBox="0 0 54 48" fill="none" stroke="#E9A074" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg>Sistem Bilgi</a>
+  <div class="cols">
+    <div class="grab"><a class="btn" href="Sistem_Bilgi_v2.0.dmg" download>
+          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v9M5 7.5 9 11.5l4-4M2.5 15.5h13"/></svg>
+          Download for Mac</a><p>Version <span class="ver">2.0</span>, <span class="size">1.1</span> MB<br>macOS 13 or later, Apple silicon and Intel</p></div>
+    <div><h2>Page</h2><ul><li><a href="en.html#uygulama">The app</a></li><li><a href="en.html#kurulum">Install</a></li><li><a href="en.html#sorunlar">Troubleshooting</a></li><li><a href="faq.html">FAQ</a></li><li><a href="en.html#previous-versions">Previous versions</a></li><li><a aria-current="page" href="release-notes.html">Release notes</a></li></ul></div>
+    <div class="lang-col"><h2>Language</h2><ul class="tongues"><li><a href="release-notes.html" lang="en" aria-current="page">English</a></li><li><a href="versionshinweise.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="notes-de-version.html" lang="fr" hreflang="fr">Français</a></li><li><a href="notas-de-version.html" lang="es" hreflang="es">Español</a></li><li><a href="note-di-rilascio.html" lang="it" hreflang="it">Italiano</a></li><li><a href="versionsnoter.html" lang="da" hreflang="da">Dansk</a></li><li><a href="surum-notlari.html" lang="tr" hreflang="tr">Türkçe</a></li></ul></div>
+    <div><h2>ModelPC</h2><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.youtube.com/@model-pc">YouTube</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi">GitHub</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi/blob/main/LICENSE">MIT license</a></li></ul></div>
+  </div>
+</div></footer>
+<script>
+const drops = [...document.querySelectorAll('.drop')];
+document.addEventListener('click', e => { for (const d of drops) if (!d.contains(e.target) || e.target.closest('.drop a')) d.open = false; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') for (const d of drops) if (d.open) { d.open = false; d.firstElementChild.focus(); } });
+</script>
+</body>
+</html>

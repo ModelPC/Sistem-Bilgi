@@ -36,6 +36,8 @@ Uygulama yalnızca genel IP adresinizi göstermek için api.ipify.org adresine b
 
 [Sistem Bilgi 1.1](https://github.com/ModelPC/Sistem-Bilgi/releases/tag/v1.1) (8 Mart 2026)
 
+Sürümlerde neler değişti: [Sürüm notları](https://modelpc.github.io/Sistem-Bilgi/surum-notlari.html)
+
 Sorularınız için: [Sık sorulan sorular](https://modelpc.github.io/Sistem-Bilgi/sss.html)
 
 ## Lisans
