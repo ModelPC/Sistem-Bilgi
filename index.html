@@ -7,128 +7,15 @@
 <meta name="description" content="Sistem Bilgi’yi Mac’inize indirin ve üç adımda kurun. macOS 13 ve üzeri, Apple Silicon ve Intel.">
 <meta property="og:title" content="Sistem Bilgi: Mac’inizi canlı bir anakart olarak görün">
 <meta property="og:image" content="https://modelpc.github.io/Sistem-Bilgi/overview-dark.jpg">
+<link rel="alternate" hreflang="tr" href="https://modelpc.github.io/Sistem-Bilgi/">
+<link rel="alternate" hreflang="en" href="https://modelpc.github.io/Sistem-Bilgi/en.html">
 <link rel="icon" href="icon.png">
-<style>
-:root{
-  color-scheme:light dark;
-  --canvas:#E4E9E7; --surface:#F7F9F8; --line:#C5CFCB; --ink:#10282A; --soft:#48605F; --copper:#A64F22; --on-copper:#F7F9F8;
-  --board:#12393B; --deep:#0C2A2D; --pack:#0A1E21; --b-ink:#EAF1EE; --b-soft:#A3BCB8; --trace:#E9A074; --mint:#7CD3B6;
-}
-@media (prefers-color-scheme:dark){:root{
-  --canvas:#0C1719; --surface:#14252A; --line:#25393D; --ink:#EAF1EE; --soft:#9FB5B2; --copper:#E9A074; --on-copper:#0C1719;
-}}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--canvas);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-h1,h2,h3{font-stretch:expanded;font-weight:700;line-height:1.15;text-wrap:balance}
-p{text-wrap:pretty}
-a{color:inherit}
-img{display:block;max-width:100%;height:auto}
-:focus-visible{outline:3px solid var(--trace);outline-offset:3px;border-radius:6px}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-
-.hero{background:linear-gradient(160deg,var(--board),var(--deep));color:var(--b-ink);overflow:hidden}
-.hero .wrap{padding:28px 0 0}
-.brand{display:flex;align-items:center;gap:12px;font-weight:600}
-.brand span{width:38px;height:38px;border-radius:10px;background:var(--trace);display:grid;place-items:center}
-.brand svg{width:24px}
-.pitch{max-width:780px;padding:64px 0 44px}
-h1{font-size:clamp(2.1rem,5.4vw,3.7rem);letter-spacing:-.015em}
-.pitch p{margin-top:18px;font-size:1.15rem;color:var(--b-soft);max-width:54ch}
-.get{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:30px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;background:var(--trace);color:#0C1719;font-weight:650;text-decoration:none;transition:background .15s}
-.btn:hover{background:#F3B48D}
-.btn:active{background:#D88D60}
-.btn svg{width:18px;height:18px}
-.get small{color:var(--b-soft);font-size:.92rem;line-height:1.45}
-.shot{border-radius:14px 14px 0 0;width:100%;border:1px solid #ffffff22;border-bottom:0}
-
-section{padding:88px 0}
-h2{font-size:clamp(1.6rem,3.4vw,2.35rem)}
-
-/* Adımları birbirine bağlayan bakır yol */
-.steps{list-style:none;padding:0;margin-top:44px}
-.step{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(0,1.05fr);gap:0 32px;position:relative;padding-bottom:64px}
-.step:last-child{padding-bottom:0}
-.step::before{content:"";position:absolute;left:25px;top:52px;bottom:0;width:2px;background:var(--copper)}
-.step:last-child::before{display:none}
-.pad{width:52px;height:52px;border-radius:12px;background:var(--copper);color:var(--on-copper);display:grid;place-items:center;font-weight:700;font-size:1.3rem;font-stretch:expanded}
-.step h3{font-size:1.35rem;padding-top:11px}
-.step p{margin-top:12px;color:var(--soft);max-width:48ch}
-.step p b,.step li b{color:var(--ink);font-weight:600}
-.step ol{margin-top:14px;padding-left:1.25em;color:var(--soft);max-width:48ch}
-.step ol li{margin-top:8px;padding-left:4px}
-.step ol li::marker{color:var(--copper);font-weight:600}
-.art{background:var(--pack);border-radius:16px;color:var(--b-ink);min-height:236px;display:grid;place-items:center;padding:28px 20px}
-
-.file{display:flex;align-items:center;gap:16px;background:var(--board);border-radius:12px;padding:16px 20px;max-width:100%}
-.file svg{width:40px;flex:none}
-.file strong{display:block;font-weight:600;overflow-wrap:anywhere;line-height:1.35}
-.file span{color:var(--b-soft);font-size:.9rem}
-
-.drag{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,30px);width:100%;text-align:center;font-size:.9rem}
-.drag figure{width:108px}
-.tile{width:84px;height:84px;margin:0 auto 10px;border-radius:20px;display:grid;place-items:center}
-.app{background:var(--trace)} .app svg{width:50px}
-.folder{background:var(--board)} .folder svg{width:54px}
-.drag>svg{width:clamp(44px,10vw,96px);flex:none}
-.move{animation:go 2.6s ease-in-out infinite}
-@keyframes go{0%{stroke-dashoffset:100}55%,100%{stroke-dashoffset:0}}
-
-.sheet{width:min(380px,100%);display:grid;gap:12px;font-size:.92rem}
-.row{background:var(--board);border-radius:12px;padding:16px 18px}
-.row em{font-style:normal;color:var(--b-soft);display:block;line-height:1.5}
-.row strong{font-weight:600}
-.pill{display:inline-block;margin-top:12px;padding:6px 14px;border-radius:8px;background:var(--trace);color:#0C1719;font-weight:600}
-.pill.off{background:#ffffff1c;color:var(--b-ink)}
-
-details{margin-top:18px;max-width:48ch;border-top:1px solid var(--line);padding-top:14px;color:var(--soft)}
-summary{cursor:pointer;color:var(--ink);font-weight:600}
-details p{margin-top:8px}
-
-.after{background:var(--surface)}
-.after .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:64px;align-items:center}
-.after .panel{border-radius:16px;box-shadow:0 18px 50px #0006;width:100%}
-.after dl{margin-top:28px}
-.after dt{font-weight:600;margin-top:20px}
-.after dd{margin:4px 0 0;color:var(--soft);max-width:60ch}
-
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 64px}
-.facts h2{font-size:1.35rem}
-.facts p,.facts ul{margin-top:12px;color:var(--soft);max-width:56ch}
-.facts ul{padding-left:1.1em}
-.facts li{margin-top:6px}
-.old{grid-column:1/-1;border-top:1px solid var(--line);padding-top:40px}
-.old ul{list-style:none;padding:0;max-width:none}
-.old li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 28px;background:var(--surface);border-radius:12px;padding:16px 20px;margin-top:16px}
-.old strong{color:var(--ink);font-weight:600}
-.old a{margin-left:auto;color:var(--copper);font-weight:600;padding:8px 0}
-code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
-.hash{display:block;margin-top:12px;padding:14px 16px;border-radius:10px;background:var(--surface);color:var(--ink);user-select:all}
-
-footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--soft);font-size:.95rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px}
-footer a,footer span{display:inline-block;padding:6px 0}
-
-@media (max-width:860px){
-  section{padding:60px 0}
-  .pitch{padding:44px 0 34px}
-  .step{grid-template-columns:44px minmax(0,1fr);gap:0 18px;padding-bottom:48px}
-  .step::before{left:21px;top:44px}
-  .pad{width:44px;height:44px;font-size:1.1rem}
-  .step h3{padding-top:8px;font-size:1.2rem}
-  .art{grid-column:2;margin-top:22px;min-height:0;padding:26px 16px}
-  .after .wrap,.facts{grid-template-columns:minmax(0,1fr);gap:40px}
-  .after .panel{max-width:280px}
-  .drag figure{width:84px}.tile{width:68px;height:68px;border-radius:16px}.app svg,.folder svg{width:42px}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.move{animation:none}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="hero">
   <div class="wrap">
-    <div class="brand"><span><svg viewBox="0 0 54 48" fill="none" stroke="#0C1719" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg></span>Sistem Bilgi</div>
+    <div class="brand"><span><svg viewBox="0 0 54 48" fill="none" stroke="#0C1719" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg></span>Sistem Bilgi<nav aria-label="Sayfa"><a href="#uygulama">Uygulama</a><a href="#kurulum">Kurulum</a><a href="#sorunlar">Sorun giderme</a><a class="lang" href="en.html" lang="en" hreflang="en">English</a></nav></div>
     <div class="pitch">
       <h1>Mac’inizi canlı bir anakart olarak görün</h1>
       <p>İşlemci, bellek, depolama, ağ ve pil tek ekranda. İndirin, üç adımda kurun.</p>
@@ -136,8 +23,9 @@ footer a,footer span{display:inline-block;padding:6px 0}
         <a class="btn" href="Sistem_Bilgi_v2.0.dmg" download>
           <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v9M5 7.5 9 11.5l4-4M2.5 15.5h13"/></svg>
           Mac için indir</a>
-        <small>Sürüm <span class="ver">2.0</span>, 1,1 MB<br>macOS 13 ve üzeri, Apple Silicon ve Intel</small>
+        <small>Sürüm <span class="ver">2.0</span>, <span class="size">1,1</span> MB<br>macOS 13 ve üzeri, Apple Silicon ve Intel</small>
       </div>
+      <p class="phone">Uygulama Mac’te çalışır. Bağlantıyı kopyalayıp Mac’inizde açın.<button class="copy" type="button" data-copy="url" data-done="Kopyalandı">Bağlantıyı kopyala</button></p>
     </div>
     <picture>
       <source srcset="overview-light.jpg" media="(prefers-color-scheme:light)">
@@ -147,6 +35,19 @@ footer a,footer span{display:inline-block;padding:6px 0}
 </header>
 
 <main>
+<section class="tour" id="uygulama">
+  <div class="wrap">
+    <h2>Her bileşenin içine bakın</h2>
+    <fieldset aria-label="Uygulama sayfaları">
+        <input type="radio" name="t" id="t1" checked><input type="radio" name="t" id="t2"><input type="radio" name="t" id="t3">
+        <div class="tabs"><label for="t1">İşlemci</label><label for="t2">Bellek</label><label for="t3">Depolama</label></div>
+        <div class="view v1"><p>Her çekirdeğin yükü ayrı ayrı görünür. Geçmiş grafiği, Mac’inizin ne zaman zorlandığını gösterir.</p><picture><source srcset="cpu-light.jpg" media="(prefers-color-scheme:light)"><img src="cpu-dark.jpg" width="1620" height="1110" loading="lazy" alt="İşlemci sayfası: çekirdek yükleri, geçmiş grafiği ve kullanım dağılımı"></picture></div>
+        <div class="view v2"><p>Belleğin uygulamalara, sisteme ve önbelleğe nasıl paylaştırıldığını görün. Önbellek dolu sayılmaz, çünkü gerektiğinde hemen boşalır.</p><picture><source srcset="memory-light.jpg" media="(prefers-color-scheme:light)"><img src="memory-dark.jpg" width="1620" height="1110" loading="lazy" alt="Bellek sayfası: bellek dağılımı ve geçmiş grafiği"></picture></div>
+        <div class="view v3"><p>Dolu ve boş alanı bir bakışta görün. Bağlı yerel diskler de burada listelenir.</p><picture><source srcset="storage-light.jpg" media="(prefers-color-scheme:light)"><img src="storage-dark.jpg" width="1620" height="1110" loading="lazy" alt="Depolama sayfası: dolu ve boş alan"></picture></div>
+    </fieldset>
+  </div>
+</section>
+
 <section id="kurulum">
   <div class="wrap">
     <h2>Kurulum</h2>
@@ -220,7 +121,20 @@ footer a,footer span{display:inline-block;padding:6px 0}
   </div>
 </section>
 
-<section>
+<section id="sorunlar">
+  <div class="wrap">
+    <h2>Sorun giderme</h2>
+    <div class="faq">
+      <details><summary>“Yine de Aç” düğmesi görünmüyor</summary><p>Düğme ancak uygulamayı açmayı denedikten sonra çıkar ve bir süre sonra kaybolur. Sistem Bilgi’yi bir kez daha açmayı deneyin, uyarıda Bitti’ye basın ve hemen Gizlilik ve Güvenlik bölümüne dönün.</p></details>
+      <details><summary>Simge menü çubuğunda yok</summary><p>Önce Ayarlar’da <b>Menü çubuğunda göster</b>’in açık olduğuna bakın. Açıksa menü çubuğunda yer kalmamış olabilir; çentikli Mac’lerde sığmayan simgeler gizlenir. Birkaç uygulamayı kapatıp yeniden bakın.</p></details>
+      <details><summary>Uygulama açılıyor ama pencere gelmiyor</summary><p><b>Açılışta pencereyi göster</b> kapalıysa uygulama yalnızca menü çubuğunda başlar. Menü çubuğundaki simgeye tıklayıp <b>Pencereyi Aç</b>’a basın.</p></details>
+      <details><summary>Dili değiştirdim ama değişmedi</summary><p>Yeni dil, uygulama yeniden açılınca geçerli olur. Uygulamadan çıkıp tekrar açın.</p></details>
+      <details><summary>Sorunum burada yok</summary><p><a href="mailto:modelpc91@gmail.com">E-posta gönderin</a>. Mac modelinizi, macOS sürümünüzü ve ekranda gördüğünüz iletiyi yazın.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="trouble">
   <div class="wrap facts">
     <div>
       <h2>Yeni sürüme geçmek</h2>
@@ -236,8 +150,11 @@ footer a,footer span{display:inline-block;padding:6px 0}
     </div>
     <div>
       <h2>Dosyayı doğrulamak</h2>
-      <p>İndirdiğiniz dosyanın SHA-256 değeri şununla aynı olmalı:</p>
+      <p>Terminal’de şu komutu çalıştırın:</p>
+      <pre><code>shasum -a 256 ~/Downloads/Sistem_Bilgi_v2.0.dmg</code></pre>
+      <p>Sonuç şununla aynı olmalı:</p>
       <code class="hash">c981eeba0120174f94310edeabcaa01ba325e9e5841a9784178bb828a75768e1</code>
+      <button class="copy" type="button" data-copy="hash" data-done="Kopyalandı">Değeri kopyala</button>
     </div>
     <div class="old" id="onceki-surumler">
       <h2>Önceki sürümler</h2>
@@ -250,6 +167,15 @@ footer a,footer span{display:inline-block;padding:6px 0}
 </section>
 </main>
 
-<footer><div class="wrap"><span>ModelPC</span><a href="mailto:modelpc91@gmail.com">E-posta gönder</a><a href="https://www.youtube.com/@model-pc">YouTube</a></div></footer>
+<footer><div class="wrap"><span>ModelPC</span><a href="mailto:modelpc91@gmail.com">E-posta gönder</a><a href="https://www.youtube.com/@model-pc">YouTube</a><a href="https://github.com/ModelPC/Sistem-Bilgi">GitHub</a><a href="https://github.com/ModelPC/Sistem-Bilgi/blob/main/LICENSE">MIT lisansı</a></div></footer>
+<script>
+for (const b of document.querySelectorAll('[data-copy]')) b.addEventListener('click', async () => {
+  const text = b.dataset.copy === 'url' ? location.href.split('#')[0] : document.querySelector('.hash').textContent;
+  const label = b.textContent;
+  try { await navigator.clipboard.writeText(text); b.textContent = b.dataset.done; }
+  catch { prompt(label, text); return; }
+  setTimeout(() => b.textContent = label, 2000);
+});
+</script>
 </body>
 </html>

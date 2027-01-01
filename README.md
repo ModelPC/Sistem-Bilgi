@@ -4,7 +4,7 @@ Mac’inizi canlı bir anakart olarak gösteren sistem izleme uygulaması. İşl
 
 *A system monitor that shows your Mac as a live logic board. Available in Turkish, English, German, French, Spanish, Italian and Danish.*
 
-**[Kurulum sayfası](https://modelpc.github.io/Sistem-Bilgi/)** · **[Son sürümü indir](https://github.com/ModelPC/Sistem-Bilgi/releases/latest)**
+**[Kurulum sayfası](https://modelpc.github.io/Sistem-Bilgi/)** · **[Install page (English)](https://modelpc.github.io/Sistem-Bilgi/en.html)** · **[Son sürümü indir](https://github.com/ModelPC/Sistem-Bilgi/releases/latest)**
 
 ![Sistem Bilgi penceresi: ortada işlemci, çevresinde bellek, depolama, ağ ve pil](overview-dark.jpg)
 
