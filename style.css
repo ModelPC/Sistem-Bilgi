@@ -118,9 +118,6 @@ details p{margin-top:8px}
 code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 .hash{display:block;margin-top:12px;padding:14px 16px;border-radius:10px;background:var(--surface);color:var(--ink);user-select:all}
 
-footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--soft);font-size:.95rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px}
-footer a,footer span{display:inline-block;padding:6px 0}
 
 .phone{display:none}
 .copy{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
@@ -150,6 +147,22 @@ footer a,footer span{display:inline-block;padding:6px 0}
 .facts pre{margin-top:12px;white-space:pre-wrap}
 .hash+.copy{margin-top:12px}
 
+/* Alt bilgi: logodan kenarlara uzanan bakır yollar */
+.foot{background:var(--deep);color:var(--b-soft);padding:56px 0 48px;overflow:hidden;font-size:.96rem}
+.foot a{text-decoration:none}
+.foot .logo{width:max-content;margin:0 auto;height:56px;padding:0 26px 0 22px;color:var(--b-ink);font-size:1.1rem}
+.foot .logo svg{width:30px}
+.foot .logo::before,.foot .logo::after{width:min(560px,50vw);top:13px;bottom:13px}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:40px 48px;margin-top:52px}
+.cols h2{font-size:1rem;color:var(--b-ink);margin-bottom:8px}
+.cols ul{list-style:none;padding:0}
+.cols li a{display:inline-block;padding:7px 0;color:var(--b-soft)}
+.cols li a:hover,.cols li a[aria-current]{color:var(--b-ink)}
+.cols li a:hover{text-decoration:underline;text-decoration-color:var(--trace);text-decoration-thickness:2px;text-underline-offset:6px}
+.cols .tongues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.tongues a[aria-current]{font-weight:600}
+.grab p{margin-top:16px;line-height:1.55}
+
 @media (max-width:860px){
   .bar .wrap{height:62px}
   .links,.tools .btn,.full{display:none}
@@ -170,6 +183,12 @@ footer a,footer span{display:inline-block;padding:6px 0}
   .art{grid-column:2;margin-top:22px;min-height:0;padding:26px 16px}
   .after .wrap,.facts{grid-template-columns:minmax(0,1fr);gap:40px}
   .after .panel{max-width:280px}
+  .foot{padding:44px 0 40px}
+  .foot .logo{height:50px;padding:0 20px 0 17px;font-size:1rem}
+  .foot .logo svg{width:26px}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px;margin-top:42px}
+  .grab,.lang-col{grid-column:1/-1}
+  .lang-col{order:1}
   .drag figure{width:84px}.tile{width:68px;height:68px;border-radius:16px}.app svg,.folder svg{width:42px}
 }
 @media (max-width:560px){.tabs{gap:8px}.tabs label{padding:0 13px;font-size:.95rem}}
