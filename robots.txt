@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://modelpc.github.io/Sistem-Bilgi/sitemap.xml
