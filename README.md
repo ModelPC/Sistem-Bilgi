@@ -38,4 +38,4 @@ Uygulama yalnızca genel IP adresinizi göstermek için api.ipify.org adresine b
 
 ## Lisans
 
-[MIT](LICENSE)
+[MIT](LICENSE) · [Kullanım koşulları](https://modelpc.github.io/Sistem-Bilgi/kosullar.html)

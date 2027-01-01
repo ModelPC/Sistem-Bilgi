@@ -7,7 +7,9 @@
   --canvas:#0C1719; --surface:#14252A; --line:#25393D; --ink:#EAF1EE; --soft:#9FB5B2; --copper:#E9A074; --on-copper:#0C1719;
 }}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:34px;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:34px;-webkit-text-size-adjust:100%}
+/* Başka sayfadan gelince bölüme doğrudan atla, sayfa içinde yumuşak kay */
+html:focus-within{scroll-behavior:smooth}
 body{background:var(--canvas);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
 h1,h2,h3{font-stretch:expanded;font-weight:700;line-height:1.15;text-wrap:balance}
 p{text-wrap:pretty}
@@ -213,6 +215,8 @@ code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 .policy article p{margin-top:14px;max-width:66ch}
 .policy article a,.calm .more-link a,.note a{color:var(--copper);font-weight:600}
 .more-link{margin-top:32px}
+#checksum{scroll-margin-top:64px}
+.old{scroll-margin-top:30px}
 
 /* Alt bilgi: logodan kenarlara uzanan bakır yollar */
 .foot{background:var(--deep);color:var(--b-soft);padding:56px 0 48px;overflow:hidden;font-size:.96rem}
@@ -269,5 +273,5 @@ code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 }
 @media (max-width:560px){.pair{grid-template-columns:minmax(0,1fr)}.tabs{gap:8px}.tabs label{padding:0 13px;font-size:.95rem}}
 @media (hover:none) and (pointer:coarse){.phone{display:block;margin-top:22px;color:var(--b-ink)}.phone .copy{display:block;margin-top:10px}}
-@media (prefers-reduced-motion:reduce){.links a::after{transition:none}html{scroll-behavior:auto}.move{animation:none}}
+@media (prefers-reduced-motion:reduce){.links a::after{transition:none}html:focus-within{scroll-behavior:auto}.move{animation:none}}
 @media (max-width:365px){.art{padding-left:12px;padding-right:12px}.drag{gap:8px}.drag>svg{width:28px;min-width:0}.drag figure{width:76px}.file{padding:14px;gap:12px}.logo{margin:0 14px;padding:0 10px;font-size:.84rem;gap:7px}.logo svg{width:19px}.logo::before,.logo::after{width:12px}}
