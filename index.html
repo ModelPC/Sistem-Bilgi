@@ -98,6 +98,11 @@ details p{margin-top:8px}
 .facts p,.facts ul{margin-top:12px;color:var(--soft);max-width:56ch}
 .facts ul{padding-left:1.1em}
 .facts li{margin-top:6px}
+.old{grid-column:1/-1;border-top:1px solid var(--line);padding-top:40px}
+.old ul{list-style:none;padding:0;max-width:none}
+.old li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 28px;background:var(--surface);border-radius:12px;padding:16px 20px;margin-top:16px}
+.old strong{color:var(--ink);font-weight:600}
+.old a{margin-left:auto;color:var(--copper);font-weight:600;padding:8px 0}
 code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 .hash{display:block;margin-top:12px;padding:14px 16px;border-radius:10px;background:var(--surface);color:var(--ink);user-select:all}
 
@@ -233,6 +238,13 @@ footer a,footer span{display:inline-block;padding:6px 0}
       <h2>Dosyayı doğrulamak</h2>
       <p>İndirdiğiniz dosyanın SHA-256 değeri şununla aynı olmalı:</p>
       <code class="hash">c981eeba0120174f94310edeabcaa01ba325e9e5841a9784178bb828a75768e1</code>
+    </div>
+    <div class="old" id="onceki-surumler">
+      <h2>Önceki sürümler</h2>
+      <p>Ölçüm hataları 2.0’da düzeltildi, bu yüzden son sürümü öneririz. Eski görünümü isterseniz aynı adımlarla kurabilirsiniz; 2.0’ın yerine geçer.</p>
+      <ul>
+        <li><strong>Sürüm 1.1</strong><span>8 Mart 2026</span><span>macOS 13 ve üzeri, Apple Silicon ve Intel</span><a href="https://github.com/ModelPC/Sistem-Bilgi/releases/download/v1.1/Sistem_Bilgi_1.1.dmg">1.1’i indir</a></li>
+      </ul>
     </div>
   </div>
 </section>

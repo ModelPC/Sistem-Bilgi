@@ -30,4 +30,6 @@ macOS 13 veya üzeri. Apple Silicon ve Intel.
 
 Uygulama yalnızca genel IP adresinizi göstermek için api.ipify.org adresine bağlanır; bu da Ağ veya Rapor sayfasını açtığınızda olur.
 
-Önceki sürüm: [Sistem Bilgi 1.1](https://github.com/ModelPC/istem-Bilgi-v1.1)
+## Önceki sürümler
+
+[Sistem Bilgi 1.1](https://github.com/ModelPC/Sistem-Bilgi/releases/tag/v1.1) (8 Mart 2026)
