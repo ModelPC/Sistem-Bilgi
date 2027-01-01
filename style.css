@@ -213,8 +213,11 @@ code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 .policy article>section+section{margin-top:52px}
 .policy article h2{font-size:1.5rem}
 .policy article p{margin-top:14px;max-width:66ch}
-.policy article a,.calm .more-link a,.note a{color:var(--copper);font-weight:600}
+.policy article a,.more-link a,.note a{color:var(--copper);font-weight:600}
 .more-link{margin-top:32px}
+.policy .faq{margin-top:14px}
+.policy .faq details p{margin:0 0 20px}
+.pitch p a{color:var(--b-ink);font-weight:600}
 #checksum{scroll-margin-top:64px}
 .old{scroll-margin-top:30px}
 
