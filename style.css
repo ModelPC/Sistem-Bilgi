@@ -174,6 +174,31 @@ code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 .ways p{margin-top:6px;color:var(--soft)}
 .ways .copy{margin-top:14px}
 
+/* Hakkında */
+.lede{margin-top:14px;color:var(--soft);max-width:56ch;font-size:1.08rem}
+.source{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px 72px;align-items:start;margin-top:36px}
+.source dl,.calm dl{margin:0}
+.source dl>div{padding:18px 0;border-top:1px solid var(--line)}
+.source dl>div:last-child{padding-bottom:0}
+.source dt,.calm dt{font-weight:600}
+.source dd,.calm dd{margin:4px 0 0;color:var(--soft);max-width:58ch}
+.source img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.source picture{position:sticky;top:104px}
+.calm{background:var(--surface)}
+.calm dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-top:32px}
+.calm dt{font-size:1.1rem}
+.calm dd{margin-top:8px}
+.past{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:56px 80px;align-items:start}
+.past .step{grid-template-columns:52px minmax(0,1fr);gap:0 24px;padding-bottom:40px}
+.past .step:last-child{padding-bottom:0}
+.past .steps{margin-top:32px}
+.past .pad{font-size:1.05rem}
+.past .step h3{padding-top:13px}
+.past p{color:var(--soft);margin-top:12px;max-width:52ch}
+.past p a,.past .out a{color:var(--copper);font-weight:600}
+.past .out{display:flex;flex-wrap:wrap;gap:6px 26px;list-style:none;padding:0;margin-top:18px}
+.past .out a{display:inline-block;padding:8px 0}
+
 /* Alt bilgi: logodan kenarlara uzanan bakır yollar */
 .foot{background:var(--deep);color:var(--b-soft);padding:56px 0 48px;overflow:hidden;font-size:.96rem}
 .foot a{text-decoration:none}
@@ -211,6 +236,10 @@ code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
   .step h3{padding-top:8px;font-size:1.2rem}
   .art{grid-column:2;margin-top:22px;min-height:0;padding:26px 16px}
   .write{grid-template-columns:minmax(0,1fr)}
+  .source,.past,.calm dl{grid-template-columns:minmax(0,1fr)}
+  .source picture{position:static;order:-1}
+  .past .step{grid-template-columns:44px minmax(0,1fr);gap:0 18px}
+  .past .step h3{padding-top:10px}
   .after .wrap,.facts{grid-template-columns:minmax(0,1fr);gap:40px}
   .after .panel{max-width:280px}
   .foot{padding:44px 0 40px}

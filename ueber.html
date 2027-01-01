@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Über Sistem Bilgi</title>
+<meta name="description" content="Was Sistem Bilgi macht, woher die Messwerte kommen, Datenschutz, Versionen und ModelPC.">
+<meta property="og:title" content="Über Sistem Bilgi">
+<meta property="og:image" content="https://modelpc.github.io/Sistem-Bilgi/overview-dark-de.jpg">
+<link rel="alternate" hreflang="en" href="https://modelpc.github.io/Sistem-Bilgi/about.html">
+<link rel="alternate" hreflang="de" href="https://modelpc.github.io/Sistem-Bilgi/ueber.html">
+<link rel="alternate" hreflang="fr" href="https://modelpc.github.io/Sistem-Bilgi/a-propos.html">
+<link rel="alternate" hreflang="es" href="https://modelpc.github.io/Sistem-Bilgi/acerca-de.html">
+<link rel="alternate" hreflang="it" href="https://modelpc.github.io/Sistem-Bilgi/informazioni.html">
+<link rel="alternate" hreflang="da" href="https://modelpc.github.io/Sistem-Bilgi/om.html">
+<link rel="alternate" hreflang="tr" href="https://modelpc.github.io/Sistem-Bilgi/hakkinda.html">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css?v=765cc2b6">
+</head>
+<body id="top">
+<nav class="bar" aria-label="Seite">
+  <div class="wrap">
+    <div class="links"><a href="de.html#uygulama">Die App</a><a href="de.html#kurulum">Installation</a><a href="de.html#sorunlar">Problemlösung</a></div>
+    <details class="drop menu"><summary aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></summary><div><a href="de.html#uygulama">Die App</a><a href="de.html#kurulum">Installation</a><a href="de.html#sorunlar">Problemlösung</a><a aria-current="page" href="ueber.html">Über</a><a href="kontakt.html">Kontakt</a></div></details>
+    <a class="logo" href="de.html"><svg viewBox="0 0 54 48" fill="none" stroke="#E9A074" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg>Sistem Bilgi</a>
+    <div class="tools">
+      <div class="links more"><a aria-current="page" href="ueber.html">Über</a><a href="kontakt.html">Kontakt</a></div>
+      <details class="drop langs"><summary aria-label="Sprache: Deutsch"><span class="full">Deutsch</span><span class="code">DE</span></summary><div><a class="lang" href="about.html" lang="en" hreflang="en">English</a><a class="lang" href="a-propos.html" lang="fr" hreflang="fr">Français</a><a class="lang" href="acerca-de.html" lang="es" hreflang="es">Español</a><a class="lang" href="informazioni.html" lang="it" hreflang="it">Italiano</a><a class="lang" href="om.html" lang="da" hreflang="da">Dansk</a><a class="lang" href="hakkinda.html" lang="tr" hreflang="tr">Türkçe</a></div></details>
+      <a class="btn" href="Sistem_Bilgi_v2.0.dmg" download>Laden</a>
+    </div>
+  </div>
+</nav>
+<main>
+<header class="hero"><div class="wrap"><div class="pitch"><h1>Die App, die zeigt, was in Ihrem Mac steckt</h1><p>Sistem Bilgi zeigt jedes Bauteil vom Prozessor bis zur Batterie auf einer lebendigen Platine. Von ModelPC entwickelt, kostenlos.</p></div></div></header>
+<section><div class="wrap">
+  <h2>Woher kommen die Messwerte?</h2>
+  <p class="lede">Alle Werte liefert macOS selbst. Die App liest sie und zeichnet sie.</p>
+  <div class="source">
+    <dl>
+      <div><dt>Prozessor</dt><dd>Zeigt die Auslastung zwischen zwei Messungen. Bei Apple-Chips sind Effizienz- und Leistungskerne getrennt gruppiert.</dd></div>
+      <div><dt>Arbeitsspeicher</dt><dd>Belegter Speicher ist die Summe aus Apps, reserviertem und komprimiertem Speicher, wie in der Aktivitätsanzeige. macOS nutzt freien Speicher aus; ein hoher Wert allein ist kein Problem.</dd></div>
+      <div><dt>Festplatte</dt><dd>Startvolume und weitere verbundene Laufwerke werden einzeln angezeigt. Freier Platz enthält Dateien, die macOS bei Bedarf löschen kann.</dd></div>
+      <div><dt>Netzwerk</dt><dd>Zeigt die Geschwindigkeit von WLAN und Kabelverbindungen. Im Diagramm wächst der Download nach oben, der Upload nach unten.</dd></div>
+      <div><dt>Wärmezustand</dt><dd>Die von macOS gemeldete Stufe: Normal, Warm, Heiß oder Kritisch. Apple stellt anderen Apps keinen Gradwert bereit.</dd></div>
+      <div><dt>Aktualisierung</dt><dd>In den Einstellungen zwischen 0,5 und 5 Sekunden wählbar. Zu Beginn ist 1 Sekunde eingestellt.</dd></div>
+    </dl>
+    <picture><source srcset="cpu-light-de.jpg" media="(prefers-color-scheme:light)"><img src="cpu-dark-de.jpg" width="1620" height="1110" loading="lazy" alt="Prozessorseite: Last pro Kern, Verlauf und Lastverteilung"></picture>
+  </div>
+</div></section>
+<section class="calm"><div class="wrap">
+  <h2>Datenschutz</h2>
+  <dl>
+    <div><dt>Eine einzige Verbindung</dt><dd>Die App verbindet sich nur mit api.ipify.org, um Ihre öffentliche IP-Adresse anzuzeigen. Das geschieht, wenn Sie die Seite Netzwerk oder Bericht öffnen.</dd></div>
+    <div><dt>Keine Statistiken</dt><dd>Die App enthält keine Konten, keine Werbung und keine Nutzungsverfolgung.</dd></div>
+    <div><dt>Einstellungen bleiben auf Ihrem Mac</dt><dd>Design, Sprache und Aktualisierung werden nur auf Ihrem Computer gespeichert.</dd></div>
+  </dl>
+</div></section>
+<section><div class="wrap past">
+  <div>
+    <h2>Versionen</h2>
+    <ol class="steps">
+      <li class="step"><span class="pad">2.0</span><div><h3>1. Januar 2027</h3><p>Die Oberfläche wurde neu geschrieben: Platinenansicht, Detailseiten und ein neues Fenster in der Menüleiste. Messfehler bei Kernen, Arbeitsspeicher und Netzwerkgeschwindigkeit wurden behoben.</p></div></li>
+      <li class="step"><span class="pad">1.1</span><div><h3>8. März 2026</h3><p>Die Version mit dem alten Design. Sie können sie <a href="de.html#fruehere-versionen">weiterhin laden</a>.</p></div></li>
+    </ol>
+  </div>
+  <div>
+    <h2>ModelPC</h2>
+    <p>ModelPC ist ein YouTube-Kanal über Computertechnik, PC-Bau, Leistungstests in Spielen und künstliche Intelligenz.</p>
+    <p>Sistem Bilgi wird unter der MIT-Lizenz verbreitet.</p>
+    <ul class="out"><li><a href="https://www.youtube.com/@model-pc">YouTube</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi/blob/main/LICENSE">MIT-Lizenz</a></li></ul>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <a class="logo" href="de.html"><svg viewBox="0 0 54 48" fill="none" stroke="#E9A074" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg>Sistem Bilgi</a>
+  <div class="cols">
+    <div class="grab"><a class="btn" href="Sistem_Bilgi_v2.0.dmg" download>
+          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v9M5 7.5 9 11.5l4-4M2.5 15.5h13"/></svg>
+          Für Mac laden</a><p>Version <span class="ver">2.0</span>, <span class="size">1,1</span> MB<br>Ab macOS 13, Apple Silicon und Intel</p></div>
+    <div><h2>Seite</h2><ul><li><a href="de.html#uygulama">Die App</a></li><li><a href="de.html#kurulum">Installation</a></li><li><a href="de.html#sorunlar">Problemlösung</a></li><li><a href="de.html#fruehere-versionen">Frühere Versionen</a></li></ul></div>
+    <div class="lang-col"><h2>Sprache</h2><ul class="tongues"><li><a href="ueber.html" lang="de" aria-current="page">Deutsch</a></li><li><a href="about.html" lang="en" hreflang="en">English</a></li><li><a href="a-propos.html" lang="fr" hreflang="fr">Français</a></li><li><a href="acerca-de.html" lang="es" hreflang="es">Español</a></li><li><a href="informazioni.html" lang="it" hreflang="it">Italiano</a></li><li><a href="om.html" lang="da" hreflang="da">Dansk</a></li><li><a href="hakkinda.html" lang="tr" hreflang="tr">Türkçe</a></li></ul></div>
+    <div><h2>ModelPC</h2><ul><li><a aria-current="page" href="ueber.html">Über</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="https://www.youtube.com/@model-pc">YouTube</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi">GitHub</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi/blob/main/LICENSE">MIT-Lizenz</a></li></ul></div>
+  </div>
+</div></footer>
+<script>
+const drops = [...document.querySelectorAll('.drop')];
+document.addEventListener('click', e => { for (const d of drops) if (!d.contains(e.target) || e.target.closest('.drop a')) d.open = false; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') for (const d of drops) if (d.open) { d.open = false; d.firstElementChild.focus(); } });
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Sistem Bilgi</title>
+<meta name="description" content="What Sistem Bilgi does, where its readings come from, privacy, versions and ModelPC.">
+<meta property="og:title" content="About Sistem Bilgi">
+<meta property="og:image" content="https://modelpc.github.io/Sistem-Bilgi/overview-dark-en.jpg">
+<link rel="alternate" hreflang="en" href="https://modelpc.github.io/Sistem-Bilgi/about.html">
+<link rel="alternate" hreflang="de" href="https://modelpc.github.io/Sistem-Bilgi/ueber.html">
+<link rel="alternate" hreflang="fr" href="https://modelpc.github.io/Sistem-Bilgi/a-propos.html">
+<link rel="alternate" hreflang="es" href="https://modelpc.github.io/Sistem-Bilgi/acerca-de.html">
+<link rel="alternate" hreflang="it" href="https://modelpc.github.io/Sistem-Bilgi/informazioni.html">
+<link rel="alternate" hreflang="da" href="https://modelpc.github.io/Sistem-Bilgi/om.html">
+<link rel="alternate" hreflang="tr" href="https://modelpc.github.io/Sistem-Bilgi/hakkinda.html">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css?v=765cc2b6">
+</head>
+<body id="top">
+<nav class="bar" aria-label="Page">
+  <div class="wrap">
+    <div class="links"><a href="en.html#uygulama">The app</a><a href="en.html#kurulum">Install</a><a href="en.html#sorunlar">Troubleshooting</a></div>
+    <details class="drop menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></summary><div><a href="en.html#uygulama">The app</a><a href="en.html#kurulum">Install</a><a href="en.html#sorunlar">Troubleshooting</a><a aria-current="page" href="about.html">About</a><a href="contact.html">Contact</a></div></details>
+    <a class="logo" href="en.html"><svg viewBox="0 0 54 48" fill="none" stroke="#E9A074" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg>Sistem Bilgi</a>
+    <div class="tools">
+      <div class="links more"><a aria-current="page" href="about.html">About</a><a href="contact.html">Contact</a></div>
+      <details class="drop langs"><summary aria-label="Language: English"><span class="full">English</span><span class="code">EN</span></summary><div><a class="lang" href="ueber.html" lang="de" hreflang="de">Deutsch</a><a class="lang" href="a-propos.html" lang="fr" hreflang="fr">Français</a><a class="lang" href="acerca-de.html" lang="es" hreflang="es">Español</a><a class="lang" href="informazioni.html" lang="it" hreflang="it">Italiano</a><a class="lang" href="om.html" lang="da" hreflang="da">Dansk</a><a class="lang" href="hakkinda.html" lang="tr" hreflang="tr">Türkçe</a></div></details>
+      <a class="btn" href="Sistem_Bilgi_v2.0.dmg" download>Download</a>
+    </div>
+  </div>
+</nav>
+<main>
+<header class="hero"><div class="wrap"><div class="pitch"><h1>The app that shows what’s inside your Mac</h1><p>Sistem Bilgi shows every component, from processor to battery, on a live logic board. Made by ModelPC, free of charge.</p></div></div></header>
+<section><div class="wrap">
+  <h2>Where do the readings come from?</h2>
+  <p class="lede">Every value comes from macOS itself. The app reads it and draws it.</p>
+  <div class="source">
+    <dl>
+      <div><dt>Processor</dt><dd>Shows how busy the processor was between two readings. On Apple chips, efficiency and performance cores are grouped separately.</dd></div>
+      <div><dt>Memory</dt><dd>Used memory is the total of apps, wired and compressed memory, the same way Activity Monitor counts it. macOS puts spare memory to work, so a high figure alone isn’t a problem.</dd></div>
+      <div><dt>Storage</dt><dd>Your startup disk and any other connected disks are shown separately. Free space includes files macOS can remove when needed.</dd></div>
+      <div><dt>Network</dt><dd>Shows the speed of your Wi-Fi and wired connections. In the chart, download grows upward and upload grows downward.</dd></div>
+      <div><dt>Thermal state</dt><dd>The level macOS reports: Normal, Warm, Hot or Critical. Apple doesn’t share the value in degrees with other apps.</dd></div>
+      <div><dt>Refresh interval</dt><dd>Choose between 0.5 and 5 seconds in Settings. It starts at 1 second.</dd></div>
+    </dl>
+    <picture><source srcset="cpu-light-en.jpg" media="(prefers-color-scheme:light)"><img src="cpu-dark-en.jpg" width="1620" height="1110" loading="lazy" alt="Processor page: core loads, history chart and usage breakdown"></picture>
+  </div>
+</div></section>
+<section class="calm"><div class="wrap">
+  <h2>Privacy</h2>
+  <dl>
+    <div><dt>One connection</dt><dd>The app connects only to api.ipify.org, to show your public IP address. It does so when you open the Network or Report page.</dd></div>
+    <div><dt>No statistics</dt><dd>The app has no accounts, ads or usage tracking.</dd></div>
+    <div><dt>Settings stay on your Mac</dt><dd>Choices such as theme, language and refresh interval are stored only on your computer.</dd></div>
+  </dl>
+</div></section>
+<section><div class="wrap past">
+  <div>
+    <h2>Versions</h2>
+    <ol class="steps">
+      <li class="step"><span class="pad">2.0</span><div><h3>January 1, 2027</h3><p>The interface was rewritten: logic board view, detail pages and a new menu bar panel. Core, memory and network speed readings were fixed.</p></div></li>
+      <li class="step"><span class="pad">1.1</span><div><h3>March 8, 2026</h3><p>The version with the old design. You can <a href="en.html#previous-versions">still download it</a>.</p></div></li>
+    </ol>
+  </div>
+  <div>
+    <h2>ModelPC</h2>
+    <p>ModelPC is a YouTube channel about computer technology, PC building, gaming performance tests and artificial intelligence.</p>
+    <p>Sistem Bilgi is distributed under the MIT license.</p>
+    <ul class="out"><li><a href="https://www.youtube.com/@model-pc">YouTube</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi/blob/main/LICENSE">MIT license</a></li></ul>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <a class="logo" href="en.html"><svg viewBox="0 0 54 48" fill="none" stroke="#E9A074" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="48" height="35" rx="6"/><path d="M11 22h7l4-7 6 13 6-17 4 11h5M17 45h20"/></svg>Sistem Bilgi</a>
+  <div class="cols">
+    <div class="grab"><a class="btn" href="Sistem_Bilgi_v2.0.dmg" download>
+          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v9M5 7.5 9 11.5l4-4M2.5 15.5h13"/></svg>
+          Download for Mac</a><p>Version <span class="ver">2.0</span>, <span class="size">1.1</span> MB<br>macOS 13 or later, Apple silicon and Intel</p></div>
+    <div><h2>Page</h2><ul><li><a href="en.html#uygulama">The app</a></li><li><a href="en.html#kurulum">Install</a></li><li><a href="en.html#sorunlar">Troubleshooting</a></li><li><a href="en.html#previous-versions">Previous versions</a></li></ul></div>
+    <div class="lang-col"><h2>Language</h2><ul class="tongues"><li><a href="about.html" lang="en" aria-current="page">English</a></li><li><a href="ueber.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="a-propos.html" lang="fr" hreflang="fr">Français</a></li><li><a href="acerca-de.html" lang="es" hreflang="es">Español</a></li><li><a href="informazioni.html" lang="it" hreflang="it">Italiano</a></li><li><a href="om.html" lang="da" hreflang="da">Dansk</a></li><li><a href="hakkinda.html" lang="tr" hreflang="tr">Türkçe</a></li></ul></div>
+    <div><h2>ModelPC</h2><ul><li><a aria-current="page" href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.youtube.com/@model-pc">YouTube</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi">GitHub</a></li><li><a href="https://github.com/ModelPC/Sistem-Bilgi/blob/main/LICENSE">MIT license</a></li></ul></div>
+  </div>
+</div></footer>
+<script>
+const drops = [...document.querySelectorAll('.drop')];
+document.addEventListener('click', e => { for (const d of drops) if (!d.contains(e.target) || e.target.closest('.drop a')) d.open = false; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') for (const d of drops) if (d.open) { d.open = false; d.firstElementChild.focus(); } });
+</script>
+</body>
+</html>
