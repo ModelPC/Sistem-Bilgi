@@ -272,6 +272,9 @@ code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 .error h1{margin-top:36px;font-size:clamp(1.9rem,4.6vw,3rem)}
 .error p{margin:16px auto 0;max-width:46ch;font-size:1.1rem;color:var(--b-soft)}
 .error .btn{margin-top:30px}
+.error .btn{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11.5L12 4l9 7.5M5.5 9.5V20h13V9.5M12 20v-5.5'/%3E%3C/svg%3E")}
+.error .btn[href=""]{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 4v5.5h-5.5M19.6 9.5A8.2 8.2 0 1 0 20.2 13'/%3E%3C/svg%3E")}
+.error .btn::before{content:"";flex:none;width:19px;height:19px;background:currentColor;-webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat}
 .error .ways-out{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;margin-top:20px}
 .ways-out a{padding:10px 0;color:var(--b-ink);font-weight:500;text-decoration-color:var(--trace);text-underline-offset:5px}
 
