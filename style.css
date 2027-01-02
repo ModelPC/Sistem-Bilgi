@@ -34,6 +34,8 @@ img{display:block;max-width:100%;height:auto}
 .logo::after{left:100%;-webkit-mask:linear-gradient(270deg,transparent,#000);mask:linear-gradient(270deg,transparent,#000)}
 .tools{display:flex;align-items:center;justify-content:flex-end;gap:22px}
 .tools .btn{min-height:42px;padding:0 18px;border-radius:10px;font-size:.96rem}
+.tools .btn{gap:8px}
+.tools .btn::before{content:"";flex:none;width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 2v9M5 7.5 9 11.5l4-4M2.5 15.5h13'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 2v9M5 7.5 9 11.5l4-4M2.5 15.5h13'/%3E%3C/svg%3E") center/contain no-repeat}
 .drop{position:relative;margin:0;padding:0;border:0;max-width:none}
 .drop summary{display:flex;align-items:center;gap:9px;min-height:44px;color:var(--b-ink);font-weight:500;font-size:.96rem;list-style:none}
 .drop summary::-webkit-details-marker{display:none}
@@ -336,3 +338,5 @@ code{font:.86rem/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 /* Alt bilgi: simgeli uzun adlar dar sütunlara sığsın */
 @media (min-width:861px) and (max-width:1100px){.cols{grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:40px 28px}}
 @media (max-width:365px){.cols{grid-template-columns:repeat(2,minmax(min-content,1fr));column-gap:14px}.cols li{font-size:.9rem}.cols ul:not(.tongues) a{gap:7px}.cols ul:not(.tongues) a::before{width:16px;height:16px}}
+/* Üst çubuk: uzun "İndir" karşılıkları (fr, es) logoyu ortadan kaydırmasın */
+@media (min-width:1181px) and (max-width:1359px){.bar .logo{margin:0 34px}.tools{gap:16px}.tools .btn{padding:0 14px;gap:6px}}
